@@ -72,7 +72,7 @@ Amika is a Y Combinator-backed infrastructure company for running AI coding agen
 
 Everything profiled for Amika is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/amika/](https://apis.io/providers/amika/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (24)
 
 - [Amika API keys API](https://apis.io/apis/amika/amika-api-keys-api/) — The API keys API from Amika — 2 operation(s) for api keys.
 - [Amika Docker registries API](https://apis.io/apis/amika/amika-docker-registries-api/) — The Docker registries API from Amika — 2 operation(s) for docker registries.
@@ -86,6 +86,18 @@ Everything profiled for Amika is published on APIs.io rather than in this reposi
 - [Amika Services API](https://apis.io/apis/amika/amika-services-api/) — The Services API from Amika — 2 operation(s) for services.
 - [Amika Slack API](https://apis.io/apis/amika/amika-slack-api/) — The Slack API from Amika — 2 operation(s) for slack.
 - [Amika Uploads API](https://apis.io/apis/amika/amika-uploads-api/) — The Uploads API from Amika — 2 operation(s) for uploads.
+- [Amika Agent Sessions API](https://apis.io/apis/amika/amika-agentsessions-api/) — The AgentSessions API from Amika — 4 operation(s) for agentsessions.
+- [Amika Hosts API](https://apis.io/apis/amika/amika-hosts-api/) — The Hosts API from Amika — 3 operation(s) for hosts.
+- [Amika Linear API](https://apis.io/apis/amika/amika-linear-api/) — The Linear API from Amika — 1 operation(s) for linear.
+- [Amika Meta API](https://apis.io/apis/amika/amika-meta-api/) — The Meta API from Amika — 1 operation(s) for meta.
+- [Amika Sandbox Bindings API](https://apis.io/apis/amika/amika-sandboxbindings-api/) — The SandboxBindings API from Amika — 3 operation(s) for sandboxbindings.
+- [Amika Sandbox Services API](https://apis.io/apis/amika/amika-sandboxservices-api/) — The SandboxServices API from Amika — 2 operation(s) for sandboxservices.
+- [Amika Cloud accounts API](https://apis.io/apis/amika/amika-cloud-accounts-api/) — A cloud account is the organization's own account with a sandbox provider. Amika stores its API key and never returns it. Each route takes the account's id…
+- [Amika Command runs API](https://apis.io/apis/amika/amika-command-runs-api/) — A command run runs one shell command on a rig, and records its output and exit code. Runs in one session on a rig start one at a time, in order. Runs in…
+- [Amika IAM API](https://apis.io/apis/amika/amika-iam-api/) — Act for your own product's end-users. Mint a short-lived principal token for an end-user, and give it to that end-user's client app. Requests with the token…
+- [Amika Job runs API](https://apis.io/apis/amika/amika-job-runs-api/) — A job run is one execution of a job. It runs the job's steps in order, one command run per step, and stops at the first step that fails. Start a job run now…
+- [Amika Jobs API](https://apis.io/apis/amika/amika-jobs-api/) — A job runs a list of commands on one rig on a cron schedule. Each time the schedule fires, the job starts a job run. Set `enabled: false` to pause a job,…
+- [Amika Rigs (sandboxes) API](https://apis.io/apis/amika/amika-rigs-sandboxes-api/) — The Rigs (sandboxes) API from Amika, for rigs (sandboxes).
 
 ### Published properties
 
@@ -96,6 +108,49 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [amika](https://apis.io/servers/amika/amika/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Amika Agentic Access](https://apis.io/agentic-access/amika/amika-agentic-access/)
+
+#### JSON Schema (61)
+
+The data models the API reads and writes.
+
+- [AgentSessionDetail](https://apis.io/schemas/amika/amika-agent-session-detail/)
+- [AgentSessionEventFrame](https://apis.io/schemas/amika/amika-agent-session-event-frame/)
+- [AgentSessionSendRequest](https://apis.io/schemas/amika/amika-agent-session-send-request/)
+- [AgentSessionSendResponse](https://apis.io/schemas/amika/amika-agent-session-send-response/)
+- [AgentSessionStreamFrame](https://apis.io/schemas/amika/amika-agent-session-stream-frame/)
+- [ApiKeyWithValue](https://apis.io/schemas/amika/amika-api-key-with-value/)
+- [CreateApiKeyRequest](https://apis.io/schemas/amika/amika-create-api-key-request/)
+- [CreateCodexCredentialRequest](https://apis.io/schemas/amika/amika-create-codex-credential-request/)
+- [CreateCredentialRequest](https://apis.io/schemas/amika/amika-create-credential-request/)
+- [CreateDockerRegistryRequest](https://apis.io/schemas/amika/amika-create-docker-registry-request/)
+- [CreateDownloadRequest](https://apis.io/schemas/amika/amika-create-download-request/)
+- [CreateHostRequest](https://apis.io/schemas/amika/amika-create-host-request/)
+- [CreateRepositoryRequest](https://apis.io/schemas/amika/amika-create-repository-request/)
+- [CreateSandboxBindingRequest](https://apis.io/schemas/amika/amika-create-sandbox-binding-request/)
+- [CreateSandboxRequest](https://apis.io/schemas/amika/amika-create-sandbox-request/)
+- [CreateSandboxSnapshotRequest](https://apis.io/schemas/amika/amika-create-sandbox-snapshot-request/)
+- [CreateSecretRequest](https://apis.io/schemas/amika/amika-create-secret-request/)
+- [CreateUploadBatchRequest](https://apis.io/schemas/amika/amika-create-upload-batch-request/)
+- [CreateUploadRequest](https://apis.io/schemas/amika/amika-create-upload-request/)
+- [DirectWebSocketSshSessionResponse](https://apis.io/schemas/amika/amika-direct-web-socket-ssh-session-response/)
+- [DockerRegistry](https://apis.io/schemas/amika/amika-docker-registry/)
+- [DownloadResponse](https://apis.io/schemas/amika/amika-download-response/)
+- [GitUserSettingsResponse](https://apis.io/schemas/amika/amika-git-user-settings-response/)
+- [GitUserSettingsRow](https://apis.io/schemas/amika/amika-git-user-settings-row/)
+- [Host](https://apis.io/schemas/amika/amika-host/)
+- …and 36 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Amika Context](https://apis.io/jsonld/amika/amika-context/)
 
 #### Collections (12)
 
@@ -120,12 +175,31 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Amika Openapi Overlay](https://apis.io/overlays/amika/amika-openapi-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Amika API Rules](https://apis.io/rules/amika/amika-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Amika Authentication](https://apis.io/security/amika/amika-authentication/)
 - [Amika Domain Security](https://apis.io/security/amika/amika-domain-security/)
+
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Amika Plans Pricing](https://apis.io/plans/amika/amika-plans-pricing/)
+- [Amika Price Estimates](https://apis.io/plans/amika/amika-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Amika Finops](https://apis.io/finops/amika/amika-finops/)
 
 ## Where to find this API
 
