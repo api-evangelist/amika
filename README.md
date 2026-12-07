@@ -115,7 +115,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Amika Agentic Access](https://apis.io/agentic-access/amika/amika-agentic-access/)
 
-#### JSON Schema (61)
+#### JSON Schema (82)
 
 The data models the API reads and writes.
 
@@ -125,26 +125,26 @@ The data models the API reads and writes.
 - [AgentSessionSendResponse](https://apis.io/schemas/amika/amika-agent-session-send-response/)
 - [AgentSessionStreamFrame](https://apis.io/schemas/amika/amika-agent-session-stream-frame/)
 - [ApiKeyWithValue](https://apis.io/schemas/amika/amika-api-key-with-value/)
+- [CloudAccount](https://apis.io/schemas/amika/amika-cloud-account/)
+- [CloudAccountRegions](https://apis.io/schemas/amika/amika-cloud-account-regions/)
+- [CloudAccountSizes](https://apis.io/schemas/amika/amika-cloud-account-sizes/)
+- [CommandRun](https://apis.io/schemas/amika/amika-command-run/)
 - [CreateApiKeyRequest](https://apis.io/schemas/amika/amika-create-api-key-request/)
+- [CreateCloudAccountRequest](https://apis.io/schemas/amika/amika-create-cloud-account-request/)
 - [CreateCodexCredentialRequest](https://apis.io/schemas/amika/amika-create-codex-credential-request/)
+- [CreateCommandRunRequest](https://apis.io/schemas/amika/amika-create-command-run-request/)
 - [CreateCredentialRequest](https://apis.io/schemas/amika/amika-create-credential-request/)
 - [CreateDockerRegistryRequest](https://apis.io/schemas/amika/amika-create-docker-registry-request/)
 - [CreateDownloadRequest](https://apis.io/schemas/amika/amika-create-download-request/)
 - [CreateHostRequest](https://apis.io/schemas/amika/amika-create-host-request/)
+- [CreateJobRequest](https://apis.io/schemas/amika/amika-create-job-request/)
+- [CreateJobRunRequest](https://apis.io/schemas/amika/amika-create-job-run-request/)
 - [CreateRepositoryRequest](https://apis.io/schemas/amika/amika-create-repository-request/)
 - [CreateSandboxBindingRequest](https://apis.io/schemas/amika/amika-create-sandbox-binding-request/)
 - [CreateSandboxRequest](https://apis.io/schemas/amika/amika-create-sandbox-request/)
 - [CreateSandboxSnapshotRequest](https://apis.io/schemas/amika/amika-create-sandbox-snapshot-request/)
 - [CreateSecretRequest](https://apis.io/schemas/amika/amika-create-secret-request/)
-- [CreateUploadBatchRequest](https://apis.io/schemas/amika/amika-create-upload-batch-request/)
-- [CreateUploadRequest](https://apis.io/schemas/amika/amika-create-upload-request/)
-- [DirectWebSocketSshSessionResponse](https://apis.io/schemas/amika/amika-direct-web-socket-ssh-session-response/)
-- [DockerRegistry](https://apis.io/schemas/amika/amika-docker-registry/)
-- [DownloadResponse](https://apis.io/schemas/amika/amika-download-response/)
-- [GitUserSettingsResponse](https://apis.io/schemas/amika/amika-git-user-settings-response/)
-- [GitUserSettingsRow](https://apis.io/schemas/amika/amika-git-user-settings-row/)
-- [Host](https://apis.io/schemas/amika/amika-host/)
-- …and 36 more published on APIs.io
+- …and 57 more published on APIs.io
 
 #### JSON-LD (1)
 
